@@ -1,11 +1,11 @@
-<h1 align="center">Hey, I'm Hariom</h1>
-<h3 align="center">I am Software Engineer</h3>
+-<h1 align="center">Hey, I'm Hariom</h1>
+<h3 align="center">I am Full Stack Engineer</h3>
 
-- 🔭 I’m currently looking for job **in python and .NET**
+- 🔭 I’m currently looking for job **in Software Engineering and Full Stack Profile**
 
-- 🌱 I’m currently learning **C# | .NET**
+- 🌱 I’m currently upskilling by learning **React.js**
 
-- I have worked and experienced in **python**
+- I have worked and experienced in **python** 
 
 - 👨‍💻 All of my projects are available at [https://github.com/hariom2809](https://github.com/hariom2809)
 
